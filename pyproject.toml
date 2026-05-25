@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pandaorca_lab"
+version = "0.1.0"
+description = "Isaac Lab residual-PPO tracker for the ORCA-Franka pandaorca robot, with egoverse (Aria) and maple (OakD) scene configs. Consumes kinematic_replay.npz demonstrations exported by dataset_replay."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pandaorca_lab*"]
